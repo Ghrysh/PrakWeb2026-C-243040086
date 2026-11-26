@@ -1,9 +1,11 @@
 # Dependencies
 **/node_modules
 
-# Production builds
+# Production builds & Next.js cache
 **/dist
 **/dist-ssr
+**/.next
+**/out
 
 # Environment / local
 *.local
@@ -22,5 +24,6 @@ pnpm-debug.log*
 .idea
 .DS_Store
 
-# Documents
+# Documents (Laporan tidak di-push)
 *.docx
+*.pdf

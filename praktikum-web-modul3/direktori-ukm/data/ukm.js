@@ -1,0 +1,81 @@
+// data/ukm.js
+export const daftarUkm = [
+  {
+    id: 'robotika-unpas',
+    nama: 'UKM Robotika & IoT',
+    pembina: 'Ir. Hendra Wijaya, M.T.',
+    kategori: 'Teknologi',
+    tahunBerdiri: 2016,
+    status: 'Buka Pendaftaran',
+    ikon: '🤖',
+    ringkasan:
+      'Wadah pengembangan minat mahasiswa di bidang perakitan robot, mikrokontroler, dan sistem Internet of Things untuk kompetisi nasional.',
+    jadwalLatihan: 'Sabtu, 09.00 - 13.00 WIB',
+    lokasiSekretariat: 'Gedung Student Center Lt. 2 — Ruang 204',
+  },
+  {
+    id: 'cyber-security',
+    nama: 'Komunitas Cyber Security & CTF',
+    pembina: 'Dr. Raka Pratama, S.Kom., M.T.',
+    kategori: 'Teknologi',
+    tahunBerdiri: 2019,
+    status: 'Buka Pendaftaran',
+    ikon: '🛡️',
+    ringkasan:
+      'Komunitas riset keamanan jaringan, pengujian penetrasi aplikasi web, serta persiapan tim Capture The Flag antarperguruan tinggi.',
+    jadwalLatihan: 'Jumat, 15.30 - 18.00 WIB',
+    lokasiSekretariat: 'Gedung Teknik Informatika Lt. 3 — Lab Jaringan',
+  },
+  {
+    id: 'lingkung-seni',
+    nama: 'Lingkung Seni Sunda & Musik',
+    pembina: 'Dedi Suryadi, S.Sn., M.Hum.',
+    kategori: 'Seni & Budaya',
+    tahunBerdiri: 2004,
+    status: 'Buka Pendaftaran',
+    ikon: '🎭',
+    ringkasan:
+      'Unit kegiatan pelestarian kesenian tradisional Sunda, karawitan, tari kreasi, serta aransemen musik akustik kampus.',
+    jadwalLatihan: 'Rabu & Sabtu, 16.00 - 19.00 WIB',
+    lokasiSekretariat: 'Aula Kesenian Kampus Lt. 1 — Ruang Seni 02',
+  },
+  {
+    id: 'fotografi-kampus',
+    nama: 'Lensa Kampus Fotografi & Film',
+    pembina: 'Nadia Lestari, S.Ds., M.Sn.',
+    kategori: 'Seni & Budaya',
+    tahunBerdiri: 2012,
+    status: 'Kuota Penuh',
+    ikon: '📷',
+    ringkasan:
+      'Organisasi mahasiswa yang mendalami teknik fotografi jurnalistik, produksi film pendek, serta dokumentasi acara resmi universitas.',
+    jadwalLatihan: 'Kamis, 16.00 - 18.30 WIB',
+    lokasiSekretariat: 'Gedung Student Center Lt. 2 — Ruang 208',
+  },
+  {
+    id: 'futsal-unpas',
+    nama: 'UKM Futsal & Sepak Bola',
+    pembina: 'Bambang Hermawan, M.Pd.',
+    kategori: 'Olahraga',
+    tahunBerdiri: 2008,
+    status: 'Buka Pendaftaran',
+    ikon: '⚽',
+    ringkasan:
+      'Unit olahraga mahasiswa untuk pembinaan fisik, taktik permainan futsal, dan pengiriman delegasi turnamen liga mahasiswa.',
+    jadwalLatihan: 'Selasa & Jumat, 16.00 - 18.00 WIB',
+    lokasiSekretariat: 'Gelanggang Olahraga Kampus — Ruang Sekretariat 01',
+  },
+  {
+    id: 'pecinta-alam',
+    nama: 'Mahasiswa Pecinta Alam (Mapala)',
+    pembina: 'Agus Setiawan, S.T., M.Sc.',
+    kategori: 'Sosial',
+    tahunBerdiri: 1998,
+    status: 'Buka Pendaftaran',
+    ikon: '⛰️',
+    ringkasan:
+      'Organisasi kepencintaalaman yang bergerak di bidang ekspedisi gunung hutan, konservasi lingkungan, dan tanggap bencana kemanusiaan.',
+    jadwalLatihan: 'Sabtu, 08.00 - 14.00 WIB',
+    lokasiSekretariat: 'Basecamp Mapala — Area Barat Kampus IV',
+  },
+];
